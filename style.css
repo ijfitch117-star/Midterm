@@ -1,0 +1,221 @@
+body{
+    border: solid black 5px;
+}
+#container{
+    display: grid;
+        height: 100vh;
+        width: 100vw;
+        grid-template-rows: .1fr 1fr 1fr .2fr;
+        grid-template-columns: .5fr 1.25fr 1fr;
+        grid-template-areas:
+        
+        "nav nav nav"
+        "profile about hobbies"
+        "content2 content2 content2"
+        "footer footer footer"
+        
+        ;
+}
+.nav{
+    border: solid black 1px;
+    background-color: #4a6c8e;
+    grid-area: nav;
+    display: flex;
+    justify-content: left;
+    vertical-align: middle;
+}
+.nav a{
+    color: #EAEDF8;
+    font-size: 36px;
+    justify-content: center;
+    text-decoration: none;
+    gap: 5px;
+    padding: 5px;
+    border-right: solid black 1.5px;
+}
+#profile{
+    border: solid black 1px;
+    grid-area: profile;
+}
+#einstein{
+    height: 100%;
+    width: 100%;
+    object-fit:fill;
+}
+.about{
+    border: solid black 1px;
+    text-indent: 10px;
+    padding: 10px;
+    background: #EAEDF8;
+    grid-area: about;
+}
+.about h1{
+    text-align: center;
+}
+.about p{
+    font-size: 24px;
+}
+.hobbies{
+    border: solid black 1px;
+    text-indent: 10px;
+    padding: 10px;
+    background: #EAEDF8;
+    grid-area: hobbies;
+    align-items: middle;
+}
+.hobbies h1{
+    text-align: center;
+}
+.hobbies p{
+    font-size: 24px;
+}
+.hobbies img{
+    height: 200px;
+    padding: 10px;
+}
+
+.content2{
+    grid-area: content2;
+    display: grid;
+        grid-template-columns: 1fr 1fr 1.5fr;
+        grid-template-areas:
+        
+        "blog blog papers"
+
+        ;
+}
+.blog{
+    border: solid black 1px;
+    text-indent: 10px;
+    padding: 10px;
+    color: #EAEDF8;
+    background: #685144;
+    grid-area: blog;
+}
+.blog p{
+    padding-top: 0;
+    font-size: 24px;}
+.posts{
+    display: grid;
+    grid-template-areas: 
+    
+    "img text"
+    
+    ;
+}
+#blogpro{
+    margin-top: 30px;
+    grid-area: img;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+.blog p{
+    grid-area: text;
+    text-align: left;
+    padding: 5px;
+}
+#papers{
+    border: solid black 1px;
+    background: #685144;
+    text-indent: 10px;
+}
+#books{
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 5px;
+    justify-content: left;
+    grid-area: papers;
+}
+#books img{
+    justify-content: space-between;
+}
+.book{
+    align-items: center;
+}
+
+.papersImg{
+    height: 50px;
+    border-radius: 50%;
+}
+.footer{
+    border: solid black 1px;
+    background-color: #2A383F;
+    grid-area: footer;
+    display: grid;
+    grid-template-columns:.5fr 1fr .5fr;
+    grid-template-areas: 
+    
+    "references blank contactinfo"
+    ;
+}
+.references{
+    border: solid black 1px;
+    padding: 5px;
+    font-size: 20px;
+    grid-area: references;
+}
+.references p{
+    color: #EAEDF8;
+}
+
+.contactinfo{
+    border: solid black 1px;
+    grid-area: contactinfo;
+}
+.contactinfo p{
+    padding: 10px;
+    color:#EAEDF8;
+    font-size: 20px;
+}
+@media only screen and (max-width: 800px){
+
+
+    #container{
+        grid-template-columns: 1fr; 
+        grid-template-rows: 0.2fr 1.8fr  1fr 1fr 1fr 0.5fr;
+        grid-template-areas:
+
+        "nav"
+        "profile"
+        "about"
+        "hobbies"
+        "content2"
+        "footer"
+
+        ;
+    }
+    .content2{
+        grid-template-columns: 1fr; 
+        grid-template-rows: 0.2fr 1.8fr;
+        grid-template-areas:
+
+        "blog"
+        "papers"
+
+        ;
+    }
+    .footer{
+        background-color: #2A383F;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas:
+
+        "references contactinfo"
+        
+        ;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
